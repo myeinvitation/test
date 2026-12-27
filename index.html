@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- TIP LAB mm E-Invitation · © 2026 TIP LAB mm · CC BY-NC-SA 4.0 -->
+<html lang="my"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>မင်္ဂလာဖိတ်စာ — မောင်စိုင်းသီဟအောင် နှင့် မနှင်းအိဇော်</title>
+<meta name="description" content="ရန်ကုန် မင်္ဂလာပွဲသို့ လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။">
+<meta property="og:title" content="မင်္ဂလာဖိတ်စာ"><meta property="og:description" content="ဖိတ်စာလေးကို ဖွင့်ကြည့်ပေးပါ 💌">
+<meta property="og:image" content="https://drive.google.com/thumbnail?id=1aijzxW3tV5dTcCSIf_oeYkUnVNZGGfpk&sz=w1600">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101d3a;--navy2:#1b2f5e;--gold:#c9a227;--gold2:#f3d98b;--cream:#fffaf0;--ink:#26304a;--muted:#6b7280}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Pyidaungsu','Noto Sans Myanmar',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.9}
+#cover{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 30%,#2a437c,var(--navy) 70%);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;transition:opacity .8s,visibility .8s}
+#cover.open{opacity:0;visibility:hidden}
+.seal{width:92px;height:92px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:2.4rem;color:var(--gold2);margin-bottom:1.2rem;background:rgba(255,255,255,.06)}
+#cover h1{font-size:clamp(1.7rem,7vw,2.8rem);line-height:1.6}#cover p{color:#e8e2cf}
+.btn{display:inline-block;margin:.35rem;padding:.85rem 1.7rem;border-radius:999px;background:linear-gradient(135deg,var(--gold),#a8841a);color:#fff;text-decoration:none;font-weight:800;border:0;font-size:1rem;cursor:pointer;font-family:inherit;box-shadow:0 8px 24px rgba(169,132,26,.35)}
+.btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--gold);box-shadow:none}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;overflow:hidden;background:var(--navy)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(10,18,40,.88) 6%,transparent 55%)}
+.hero-text{position:relative;z-index:1;padding:2rem 1.25rem 3.2rem;color:#fff}
+.kicker{letter-spacing:.28em;color:var(--gold2);font-weight:800;font-size:.85rem}
+.hero h1{font-size:clamp(2rem,9vw,3.5rem);line-height:1.55;text-shadow:0 2px 18px rgba(0,0,0,.5)}
+section{max-width:680px;margin:auto;padding:3rem 1.25rem;text-align:center}
+h2{color:var(--navy);font-size:1.55rem;margin-bottom:1rem}
+.card{background:#fff;border:1px solid #eadfc2;border-radius:22px;padding:1.8rem 1.3rem;box-shadow:0 12px 32px rgba(16,29,58,.09);margin:1rem 0}
+.big{font-size:1.3rem;font-weight:800;color:var(--navy)}.muted{color:var(--muted)}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;max-width:500px;margin:1.2rem auto}
+.count div{background:var(--navy);color:#fff;border-radius:16px;padding:.9rem .2rem;border-bottom:3px solid var(--gold)}
+.count b{display:block;font-size:1.7rem;line-height:1.2;color:var(--gold2)}.count span{font-size:.8rem}
+.gallery{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem .2rem 1rem;-webkit-overflow-scrolling:touch}
+.gallery figure{flex:0 0 88%;max-width:600px;scroll-snap-align:center}
+.gallery img{width:100%;height:68vh;max-height:640px;object-fit:cover;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.18);cursor:zoom-in;background:#ddd}
+#lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:60;display:none;place-items:center;padding:1rem}
+#lightbox img{max-width:100%;max-height:92vh;border-radius:12px}
+#musicBtn{position:fixed;right:1rem;bottom:1rem;z-index:40;width:54px;height:54px;border-radius:50%;border:2px solid var(--gold);background:var(--navy);color:var(--gold2);font-size:1.3rem;cursor:pointer}
+.divider{color:var(--gold);letter-spacing:.6em}
+footer{text-align:center;padding:2.5rem 1rem 4rem;color:var(--muted)}
+.badge{display:inline-block;margin-top:.8rem;padding:.35rem .9rem;border:1px solid var(--gold);border-radius:999px;color:var(--navy);text-decoration:none;font-weight:700;font-size:.85rem;background:#fff}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s}.reveal.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div id="cover"><div class="seal">♥</div><p class="kicker">WEDDING INVITATION</p>
+<h1>မောင်စိုင်းသီဟအောင်<br>နှင့်<br>မနှင်းအိဇော်</h1>
+<p id="guestLine">လေးစားအပ်ပါသော ဧည့်သည်တော်ထံသို့</p>
+<button class="btn" id="openBtn" type="button">💌 ဖိတ်စာ ဖွင့်ရန်</button></div>
+
+<header class="hero">
+<img src="https://drive.google.com/thumbnail?id=1aijzxW3tV5dTcCSIf_oeYkUnVNZGGfpk&sz=w1600" alt="သတို့သား သတို့သမီး ဓာတ်ပုံ">
+<div class="hero-text"><p class="kicker">WEDDING INVITATION · YANGON</p>
+<h1>မောင်စိုင်းသီဟအောင်<br>နှင့်<br>မနှင်းအိဇော်</h1>
+<p>တို့၏ မင်္ဂလာပွဲသို့ လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်</p></div></header>
+
+<section class="reveal"><p class="divider">✦ ✦ ✦</p>
+<p>နှစ်ဖက်မိဘများ၏ ကြီးမှူးမှုဖြင့် ကျင်းပမည့် ကျွန်တော်၊ ကျွန်မတို့၏ မင်္ဂလာပွဲသို့ တက်ရောက်ချီးမြှင့်ပေးပါရန် လေးစားစွာ ဖိတ်ကြားအပ်ပါသည်။</p></section>
+
+<section class="reveal"><h2>📅 ပွဲနေ့ရက်နှင့် အချိန်</h2><div class="card">
+<p class="big">၂၀၂၇ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက် (စနေနေ့)</p>
+<p>နံနက် ၉:၀၀ နာရီမှ နေ့လယ် ၁၂:၀၀ နာရီအထိ</p></div>
+<p class="muted">ပွဲစတင်ရန် ကျန်ရှိချိန်</p>
+<div class="count" id="countdown"><div><b id="d">–</b><span>ရက်</span></div><div><b id="h">–</b><span>နာရီ</span></div><div><b id="m">–</b><span>မိနစ်</span></div><div><b id="s">–</b><span>စက္ကန့်</span></div></div>
+<button class="btn ghost" id="icsBtn" type="button">📆 Calendar ထဲ ထည့်ရန်</button></section>
+
+<section class="reveal"><h2>📍 ပွဲနေရာ</h2><div class="card">
+<p class="big">မဟာဂန္ဓာရီကျောင်း</p>
+<p>သစ်ဆိမ့်ကုန်းရပ်ကွက်၊ သယ်န်းကျွန်းကြီးအုပ်စု၊<br>မင်္ဂလာဒုံမြို့နယ်၊ ရန်ကုန်မြို့</p></div>
+<a class="btn" href="https://maps.app.goo.gl/CPEkiaMyYPmiA3iN8" target="_blank" rel="noopener">🗺️ Google Maps မှာ ကြည့်ရန်</a></section>
+
+<section class="reveal"><h2>📷 အမှတ်တရ ဓာတ်ပုံများ</h2><p class="muted">ဘေးသို့ ဆွဲကြည့်ပါ — ပုံကို နှိပ်ရင် အကြီးကြည့်နိုင်ပါတယ်</p>
+<div class="gallery" id="gallery"></div><p class="muted" id="counter"></p></section>
+
+<section class="reveal"><h2>💌 သတင်းစကား / ဆက်သွယ်ရန် (ဆန္ဒရှိပါက)</h2>
+<p class="muted">မဖြစ်မနေ မဟုတ်ပါ။ အဆင်မပြေမှုများရှိ၍ ကြိုတင် အကြောင်းကြားပေးချင်ပါက ဖြစ်စေ၊ အစီအစဉ်ပြီးနောက် သတင်းစကား ပေးပို့ချင်ပါက ဖြစ်စေ၊ အမှတ်တရ ဓာတ်ပုံများ ပြန်ပို့ပေးချင်ပါက ဖြစ်စေ ပွဲရှင်ထံ တိုက်ရိုက် ဆက်သွယ်နိုင်ပါတယ်။</p>
+<button class="btn ghost" id="shareBtn" type="button">🔗 ဖိတ်စာ Link မျှဝေရန်</button></section>
+
+<footer><p class="divider">✦ ✦ ✦</p><p>ကြွရောက်ပေးမှုအတွက် ကျေးဇူးအထူးတင်ရှိပါသည် 🙏</p>
+<a class="badge" href="https://tiplabmm.github.io/security/" target="_blank" rel="noopener">🛡 TIP Lab Official — စစ်ဆေးရန်</a>
+<p style="margin-top:.7rem;font-size:.7rem;line-height:1.6"><a href="https://tiplabmm.github.io" target="_blank" rel="noopener" style="color:inherit;font-weight:700;text-decoration:none">TIP LAB mm</a> · <a href="https://tiplabmm.github.io" target="_blank" rel="noopener" style="color:inherit">tiplabmm.github.io</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener license" style="color:inherit">CC BY-NC-SA 4.0</a></p></footer>
+
+<button id="musicBtn" type="button" aria-label="တီးလုံး ဖွင့်/ပိတ်">🎵</button>
+<div id="lightbox"><img alt="ဓာတ်ပုံ အကြီး"></div>
+<script>
+const photos=["1EtjCxAiNUmoRVDU_Dol8RFsiJUw5OcN6","1rmlnWnmNa3Pew9bISUuUzqRd-OXwnr2h","1rQRAKcHgdIp5rIL7Izyc20u_EL78AkXh","1SCUzTr2Hq0iyq3gCvUZpD6XPgOmUEkjf","1jWCBYiprPRxFv8UjGaqpi-uoJ2OHFWh7"];
+const gal=document.getElementById('gallery');
+photos.forEach((id,i)=>{const f=document.createElement('figure');const im=document.createElement('img');
+im.src=`https://drive.google.com/thumbnail?id=${id}&sz=w1600`;im.alt='အမှတ်တရ ဓာတ်ပုံ '+(i+1);im.loading='lazy';
+im.onclick=()=>{const lb=document.getElementById('lightbox');lb.querySelector('img').src=im.src;lb.style.display='grid'};
+f.appendChild(im);gal.appendChild(f)});
+document.getElementById('lightbox').onclick=e=>e.currentTarget.style.display='none';
+const counter=document.getElementById('counter');
+function upd(){const i=Math.min(photos.length,Math.max(1,Math.round(gal.scrollLeft/(gal.clientWidth*.9))+1));counter.textContent=i+' / '+photos.length}
+gal.addEventListener('scroll',upd,{passive:true});upd();
+
+const guest=new URLSearchParams(location.search).get('to');
+if(guest)document.getElementById('guestLine').textContent='လေးစားအပ်ပါသော '+guest+' ထံသို့';
+
+const target=new Date('2027-02-27T09:00:00+06:30').getTime(),pad=n=>String(n).padStart(2,'0');
+function tick(){const diff=target-Date.now();if(diff<=0){document.getElementById('countdown').innerHTML='<p class="big">ပွဲ စတင်နေပါပြီ 🎉</p>';return}
+d.textContent=Math.floor(diff/864e5);h.textContent=pad(Math.floor(diff/36e5)%24);m.textContent=pad(Math.floor(diff/6e4)%60);s.textContent=pad(Math.floor(diff/1e3)%60)}
+tick();setInterval(tick,1000);
+
+document.getElementById('icsBtn').onclick=()=>{
+const fmt=dt=>dt.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//TIP LAB mm//E-Invitation//MY','BEGIN:VEVENT',
+'UID:'+Date.now()+'@tiplabmm','DTSTAMP:'+fmt(new Date()),'DTSTART:'+fmt(new Date(target)),
+'DTEND:'+fmt(new Date(target+3*36e5)),'SUMMARY:မင်္ဂလာပွဲ — မောင်စိုင်းသီဟအောင် နှင့် မနှင်းအိဇော်',
+'LOCATION:မဟာဂန္ဓာရီကျောင်း\\, မင်္ဂလာဒုံမြို့နယ်\\, ရန်ကုန်မြို့','END:VEVENT','END:VCALENDAR'].join('\r\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+a.download='yangon-wedding-invitation.ics';a.click();URL.revokeObjectURL(a.href)};
+
+document.getElementById('shareBtn').onclick=async()=>{
+const data={title:document.title,text:'မင်္ဂလာဖိတ်စာလေးကို ဖွင့်ကြည့်ပေးပါ 💌',url:location.href};
+try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(location.href);alert('Link ကူးယူပြီးပါပြီ ✅')}}catch(e){}};
+
+/* Original gentle Web Audio tune — starts only after guest taps open/music */
+let ctx=null,timer=null,step=0,playing=false;
+const notes=[523.25,587.33,659.25,783.99,659.25,587.33,523.25,440,523.25,659.25,783.99,880,783.99,659.25,587.33,523.25];
+function tone(f){if(!ctx)return;const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;
+g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.12,ctx.currentTime+.04);
+g.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.85);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.9)}
+function startMusic(){try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume().catch(()=>{});
+if(playing)return;playing=true;document.getElementById('musicBtn').textContent='⏸️';
+tone(notes[step++%notes.length]);timer=setInterval(()=>tone(notes[step++%notes.length]),900)}catch(e){}}
+function stopMusic(){playing=false;clearInterval(timer);document.getElementById('musicBtn').textContent='🎵'}
+document.getElementById('musicBtn').onclick=()=>playing?stopMusic():startMusic();
+document.getElementById('openBtn').onclick=()=>{document.getElementById('cover').classList.add('open');startMusic()};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
